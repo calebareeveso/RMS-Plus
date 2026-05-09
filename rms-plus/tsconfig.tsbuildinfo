@@ -1,0 +1,1 @@
+{"root":["./src/background.ts","./src/vite-env.d.ts","./src/components/foldablesidepanel.tsx","./src/hooks/useextensionmeta.ts","./src/hooks/usefoldstate.ts","./src/lib/queryclient.ts","./src/sidepanel/app.tsx","./src/sidepanel/main.tsx","./vite.config.ts","./manifest.config.ts"],"version":"5.7.3"}
